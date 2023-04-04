@@ -1,0 +1,1 @@
+Vagrant is a tool that abstracts _providers_ like Hyper-V, VitualBox, VMWare workstation with a command-line interface driven with a `Vagrantfile`.
