@@ -1,0 +1,1 @@
+Kickstart is a way to parameterize the Anaconda installer of RedHat-like Linux systems. A _kickstart config_ file defines various items so that the installer can run unattended, and over the network if needed.
