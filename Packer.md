@@ -1,0 +1,1 @@
+Packer is a tool that can create **base images** for a variety of _providers_. A provider can be a hypervisor that runs virtual machines, like VMWare, Hyper-V, or VirtualBox, but cloud providers, and container runtimes are valid providers too.
